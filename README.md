@@ -40,3 +40,5 @@ This project was completed to practice:
 - Hover effects and animations
 - Improved typography
 - Additional product content and site sections
+
+![Initial Page](image-1.png)
