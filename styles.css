@@ -17,6 +17,11 @@ header  img{
     margin-left: auto;
     margin-right: auto;
 }
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
 
 nav ul{
     list-style: none;
@@ -36,12 +41,23 @@ nav li{
     padding: 1rem;
     margin-top: 1rem;
 }
+h1{
+    text-align: center;
+    color: azure;
+    background-color: rgb(34, 29, 29);
+    padding: 10px;
+    margin-top: 50px;
+    border: 1px solid azure;
+    box-shadow: 2px 2px 2px white;
+}
 article{
     flex: 1;
     padding: 1rem;
     margin: 0 1rem;
     color: azure;
     background-color: rgb(34, 29, 29);
+    border: 1px solid azure;
+    box-shadow: 2px 2px 2px white;
 }
 .jewelry {
     width: 100%;
@@ -50,12 +66,34 @@ article{
     display:block;
     margin: 0 auto 1rem auto;
     border-radius: 10px;
-}   
+} 
+#card {
+    transition: transform 0.3s ease;
+}  
+#card:hover {
+    transform: scale(1.05);
+}
 
 section{
     display: flex;
     padding: 1rem;
 
+}
+.location, .contact{
+    display: block;
+    margin:20px 1rem;
+    color: azure;
+    padding: 2rem;
+    background-color: rgb(34, 29, 29); 
+    border: 1px solid azure;
+    box-shadow: 2px 2px 2px white;
+}
+.location li{
+    padding: .5rem;
+}
+.contact li{
+    list-style-type: none;
+    padding: .2rem;
 }
 footer{
     display: flex;
@@ -79,4 +117,15 @@ footer div{
 .footer-text{
     text-align: center;
     color: azure;
+}
+
+/*media queries*/
+
+@media (max-width: 768px){
+    .products{
+        flex-direction: column;
+    }
+    nav ul{
+        flex-direction: column;
+    }
 }
