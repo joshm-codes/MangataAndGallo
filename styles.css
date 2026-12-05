@@ -9,6 +9,8 @@ body{
 header{
     background-color: black;
     padding: 2rem;
+    border: 3px solid azure;
+    box-shadow: 2px 2px 2px white;
 }
 header  img{
     width: 100%;
@@ -21,6 +23,8 @@ nav {
     position: sticky;
     top: 0;
     z-index: 1000;
+    border: 3px solid azure;
+    box-shadow: 2px 2px 2px white;
 }
 
 nav ul{
@@ -34,6 +38,13 @@ nav ul{
 nav li{
     display: inline-block;
     margin: 0 3rem;
+    letter-spacing: 0.2rem;
+    text-decoration: underline;
+    transition: transform 0.3s ease;
+}
+nav li:hover{
+    transform: scale(1.1);
+    color: silver;
 }
 #about{
     color: azure;
@@ -41,7 +52,11 @@ nav li{
     padding: 1rem;
     margin-top: 1rem;
 }
+#about p{
+    line-height: 1.6;
+}
 h1{
+    letter-spacing: 2px;
     text-align: center;
     color: azure;
     background-color: rgb(34, 29, 29);
@@ -79,6 +94,9 @@ section{
     padding: 1rem;
 
 }
+h3{
+    letter-spacing: 2px;
+}
 .location, .contact{
     display: block;
     margin:20px 1rem;
@@ -89,11 +107,14 @@ section{
     box-shadow: 2px 2px 2px white;
 }
 .location li{
+    list-style-type: square;
     padding: .5rem;
+    letter-spacing: 2px;
 }
 .contact li{
     list-style-type: none;
     padding: .2rem;
+    letter-spacing: 2px;
 }
 footer{
     display: flex;
