@@ -29,15 +29,16 @@ nav {
     border: 3px solid azure;
     box-shadow: 2px 2px 2px white;
 }
-
 nav ul{
-    list-style: none;
-    text-align: center;
+    display: flex;
+    justify-content: center;
     color: azure;
     background-color: rgb(34, 29, 29);
+    gap: 3rem;
     padding: 1rem;
     margin: 0;
 }
+
 nav ul li{
     display: inline-block;
     margin: 0 3rem;
@@ -74,7 +75,7 @@ h1{
     color: azure;
     background-color: rgb(34, 29, 29);
     padding: 10px;
-    margin-top: 100px;
+    margin-top: 6rem;
     border: 1px solid azure;
     box-shadow: 2px 2px 2px white;
 }
@@ -168,7 +169,7 @@ footer div{
 /*media queries*/
 
 @media (max-width: 768px){
-    .products{
+    .scroll-section{
         flex-direction: column;
     }
     nav ul{
