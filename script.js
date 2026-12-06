@@ -27,7 +27,7 @@
                     let current = "";
 
                     sections.forEach(section => {
-                        if(window.scrollY >= section.offsetTop - 150){
+                        if(window.scrollY >= section.offsetTop - 100){
                             current = section.id;
                         }
                     });
