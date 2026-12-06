@@ -35,17 +35,27 @@ nav ul{
     padding: 1rem;
     margin: 0;
 }
-nav li{
+nav ul li{
     display: inline-block;
     margin: 0 3rem;
     letter-spacing: 0.2rem;
     text-decoration: underline;
+}
+nav ul li a{
+    display: inline-block;
+    color:azure;
     transition: transform 0.3s ease;
 }
-nav li:hover{
+nav li a.active{
+    color:silver;
+    font-weight: bold;
+    transform: scale(1.2);
+}
+nav ul li a:hover{
     transform: scale(1.1);
     color: silver;
 }
+
 #about{
     color: azure;
     text-align: center;
@@ -61,7 +71,7 @@ h1{
     color: azure;
     background-color: rgb(34, 29, 29);
     padding: 10px;
-    margin-top: 50px;
+    margin-top: 100px;
     border: 1px solid azure;
     box-shadow: 2px 2px 2px white;
 }
@@ -92,26 +102,26 @@ article{
 section{
     display: flex;
     padding: 1rem;
-
+    scroll-margin-top: 150px;
 }
 h3{
     letter-spacing: 2px;
 }
-.location, .contact{
+#store-hours, #contact{
     display: block;
-    margin:20px 1rem;
+    margin:40px 1rem;
     color: azure;
     padding: 2rem;
     background-color: rgb(34, 29, 29); 
     border: 1px solid azure;
     box-shadow: 2px 2px 2px white;
 }
-.location li{
+#store-hours li{
     list-style-type: square;
     padding: .5rem;
     letter-spacing: 2px;
 }
-.contact li{
+#contact li{
     list-style-type: none;
     padding: .2rem;
     letter-spacing: 2px;
